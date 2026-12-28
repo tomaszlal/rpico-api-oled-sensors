@@ -9,9 +9,7 @@
 #include "lwip/ip4_addr.h"
 #include "lwip/netif.h"
 #include "lwip/tcp.h"
-
-#define WIFI_SSID "TOM_HIDE"
-#define WIFI_PASSWORD "49632705"
+#include "secrets.h"
 
 // DS18B20 data pin (change if wired to a different GPIO)
 #define DS18B20_PIN 15
